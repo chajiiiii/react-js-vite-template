@@ -62,7 +62,11 @@ export default defineConfig([
       // - 밑줄(_)로 시작하는 매개변수는 예외 처리 (의도적 미사용)
       'no-unused-vars': [
         'error',
-        { varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^_' },
+        {
+          varsIgnorePattern: '^[A-Z_]',
+          argsIgnorePattern: '^_',
+          endOfLine: 'auto',
+        },
       ],
       // 중복 import 방지
       // - 동일 모듈의 여러 import 문 금지
